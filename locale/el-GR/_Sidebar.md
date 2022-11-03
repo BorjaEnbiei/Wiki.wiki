@@ -1,54 +1,52 @@
 | [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home) | [![de-DE](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/de.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-de-DE) | [![es-ES](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/es.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-es-ES) |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|                                                                                                                                                        |                                                                                                                                                              |                                                                                                                                                              |
+| --- | --- | --- |
 
 | [![lol-US](https://raw.githubusercontent.com/JustArchiNET/ArchiSteamFarm/main/resources/lol-US.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-lol-US) | [![pt-BR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/br.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-pt-BR) | [![ru-RU](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-ru-RU) | [![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home-zh-CN) |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|                                                                                                                                                                       |                                                                                                                                                              |                                                                                                                                                              |                                                                                                                                                              |
+| --- | --- | --- | --- |
 
 ***
 
-## Κεντρική
+## 👨‍🏫 Base
 
-* **[🏡 Αρχική](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home)**
-* **[🔧 Παραμετροποίηση](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Configuration)**
-* **[💬 Συχνές Ερωτήσεις](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/FAQ)**
-* **[⚙️ Ρύθμιση](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)** **(ξεκινήστε εδώ)**
-
-
-## 👨‍🎓 Κύρια
-
-* **[👥 Εξαργύρωση παιχνιδιών παρασκηνίου](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Background-games-redeemer)**
-* **[📢 Εντολές](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Commands)**
-* **[🛠️ Συμβατότητα](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compatibility)**
-* **[📋 Διαχείριση](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Management)**
-* **[⏱️ Επιδόσεις](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Performance)**
-* **[📡 Απομακρυσμένη επικοινωνία](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Remote-communication)**
-* **[👪 Κοινή χρήση Steam με την οικογένεια](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Steam-Family-Sharing)**
-* **[🔄 Ανταλλαγές](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Trading)**
+* **[🏡 Home](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home)**
+* **[🔧 Configuration](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Configuration)**
+* **[💬 FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/FAQ)**
+* **[⚙️ Setting up](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)** **(start here)**
 
 
-## 🧙 Προχωρημένα
+## 👨‍🎓️ Main
 
-* **[⌨️ Εντολές γραμμής εντολών](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Command-line-arguments)**
-* **[🚧 Απομάκρυνση](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Deprecation)**
+* **[👥 Background games redeemer](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Background-games-redeemer)**
+* **[📢 Commands](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Commands)**
+* **[🛠️ Compatibility](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compatibility)**
+* **[📋 Management](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Management)**
+* **[⏱️ Performance](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Performance)**
+* **[📡 Remote communication](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Remote-communication)**
+* **[👪 Steam Family Sharing](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Steam-Family-Sharing)**
+* **[🔄 Trading](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Trading)**
+
+
+## 🧙 Advanced
+
+* **[⌨️ Command-line arguments](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Command-line-arguments)**
+* **[🚧 Deprecation](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Deprecation)**
 * **[🐳 Docker](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Docker)**
-* **[🤔 Εκτεταμένες Συχνές Ερωτήσεις](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Extended-FAQ)**
-* **[🚀 Ρύθμιση υψηλής απόδοσης](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/High-performance-setup)**
+* **[🤔 Extended FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Extended-FAQ)**
+* **[🚀 High-performance setup](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/High-performance-setup)**
 * **[🔗 IPC](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/IPC)**
-* **[🌐 Μετάφραση](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Localization)**
-* **[📝 Καταγραφή](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Logging)**
-* **[💾 Ρύθμιση χαμηλής μνήμης](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Low-memory-setup)**
-* **[🔌 Πρόσθετα](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Plugins)**
-* **[🔐 Ασφάλεια](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Security)**
+* **[🌐 Localization](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Localization)**
+* **[📝 Logging](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Logging)**
+* **[💾 Low-memory setup](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Low-memory-setup)**
+* **[🔌 Plugins](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Plugins)**
+* **[🔐 Security](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Security)**
 * **[🧩 SteamTokenDumperPlugin](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/SteamTokenDumperPlugin)**
-* **[📦 Εφαρμογές τρίτων](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Third-party)**
-* **[📵 Έλεγχος ταυτότητας δύο παραγόντων](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Two-factor-authentication)**
+* **[📦 Third-party](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Third-party)**
+* **[📵 Two-factor authentication](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Two-factor-authentication)**
 
 
-## 👷 Προγραμματιστές
+## 👷 Developers
 
-* **[🏗️ Σύνταξη](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compilation)**
-* **[🤝 Οδηγίες συμβολής](https://github.com/JustArchiNET/ArchiSteamFarm/blob/main/.github/CONTRIBUTING.md)**
-* **[⚖️ Άδεια](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/License)**
-* **[🏭 Κύκλος κυκλοφορίας](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Release-cycle)**
+* **[🏗️ Compilation](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compilation)**
+* **[🤝 Contributing guidelines](https://github.com/JustArchiNET/ArchiSteamFarm/blob/main/.github/CONTRIBUTING.md)**
+* **[⚖️ License](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/License)**
+* **[🏭 Release cycle](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Release-cycle)**
